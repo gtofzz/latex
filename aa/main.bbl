@@ -1,0 +1,191 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{mec2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b5b7aa62cb314f3c4a80acf77ecce85c}{%
+           family={{Ministério da Educação}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{fullhash}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{fullhashraw}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{bibnamehash}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{authorbibnamehash}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{authornamehash}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{authorfullhash}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \strng{authorfullhashraw}{b5b7aa62cb314f3c4a80acf77ecce85c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Parecer CNE/CES n.º 948/2019}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb http://portal.mec.gov.br/index.php?option=com_docman&view=download&alias=128041-pces948-19&category_slug=outubro-2019&Itemid=30192
+      \endverb
+      \verb{url}
+      \verb http://portal.mec.gov.br/index.php?option=com_docman&view=download&alias=128041-pces948-19&category_slug=outubro-2019&Itemid=30192
+      \endverb
+    \endentry
+    \entry{cogep2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=44de341ea2a1cbeca29edc3575721b2d}{%
+           family={UTFPR},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{fullhash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{fullhashraw}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{bibnamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorbibnamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authornamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorfullhash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorfullhashraw}{44de341ea2a1cbeca29edc3575721b2d}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{Resolução Conjunta COPPG/COGEP n.º 01/2021}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=2615190&id_orgao_publicacao=0
+      \endverb
+      \verb{url}
+      \verb https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=2615190&id_orgao_publicacao=0
+      \endverb
+    \endentry
+    \entry{prograd2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=44de341ea2a1cbeca29edc3575721b2d}{%
+           family={UTFPR},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{fullhash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{fullhashraw}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{bibnamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorbibnamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authornamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorfullhash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorfullhashraw}{44de341ea2a1cbeca29edc3575721b2d}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{Instrução Normativa PROGRAD/UTFPR n.º 8/2021}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=2651593&id_orgao_publicacao=0
+      \endverb
+      \verb{url}
+      \verb https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=2651593&id_orgao_publicacao=0
+      \endverb
+    \endentry
+    \entry{coele2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=44de341ea2a1cbeca29edc3575721b2d}{%
+           family={UTFPR},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{fullhash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{fullhashraw}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{bibnamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorbibnamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authornamehash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorfullhash}{44de341ea2a1cbeca29edc3575721b2d}
+      \strng{authorfullhashraw}{44de341ea2a1cbeca29edc3575721b2d}
+      \field{extraname}{3}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{8}
+      \field{title}{Instrução Normativa COELE-CM/UTFPR n.º 2/2023}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3959590&id_orgao_publicacao=0
+      \endverb
+      \verb{url}
+      \verb https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3959590&id_orgao_publicacao=0
+      \endverb
+    \endentry
+    \entry{Knuth1986a}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=16ba958eaf56fad580491eef4f771cee}{%
+           family={Knuth},
+           familyi={K\bibinitperiod},
+           given={Donald\bibnamedelima Ervin},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Addison-Wesley Longman Publishing Co., Inc.}%
+      }
+      \strng{namehash}{16ba958eaf56fad580491eef4f771cee}
+      \strng{fullhash}{16ba958eaf56fad580491eef4f771cee}
+      \strng{fullhashraw}{16ba958eaf56fad580491eef4f771cee}
+      \strng{bibnamehash}{16ba958eaf56fad580491eef4f771cee}
+      \strng{authorbibnamehash}{16ba958eaf56fad580491eef4f771cee}
+      \strng{authornamehash}{16ba958eaf56fad580491eef4f771cee}
+      \strng{authorfullhash}{16ba958eaf56fad580491eef4f771cee}
+      \strng{authorfullhashraw}{16ba958eaf56fad580491eef4f771cee}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Computers \& Typesetting, Vol. A: The Texbook}
+      \field{year}{1986}
+    \endentry
+    \entry{Lamport1994}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=5d77435450d10a850a5b58577b9a456b}{%
+           family={Lamport},
+           familyi={L\bibinitperiod},
+           given={Leslie},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Addison Wesley}%
+      }
+      \strng{namehash}{5d77435450d10a850a5b58577b9a456b}
+      \strng{fullhash}{5d77435450d10a850a5b58577b9a456b}
+      \strng{fullhashraw}{5d77435450d10a850a5b58577b9a456b}
+      \strng{bibnamehash}{5d77435450d10a850a5b58577b9a456b}
+      \strng{authorbibnamehash}{5d77435450d10a850a5b58577b9a456b}
+      \strng{authornamehash}{5d77435450d10a850a5b58577b9a456b}
+      \strng{authorfullhash}{5d77435450d10a850a5b58577b9a456b}
+      \strng{authorfullhashraw}{5d77435450d10a850a5b58577b9a456b}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{LaTeX: A document preparation system, User’s guide and reference manual}
+      \field{year}{1994}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
